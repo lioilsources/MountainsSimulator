@@ -2,7 +2,7 @@
 
 Roblox hra: létání nad reálným terénem pěti pohoří. Terén se předpočítá
 offline Go toolem do heightmap, Studio je importuje. Letový model vychází
-z `../DoggioFight/roblox` (Luanti hra DoggioWars a její Roblox port) — když
+z `../DoggioWars/roblox` (Luanti hra DoggioWars a její Roblox port) — když
 řešíš "feel" letu, koukej tam.
 
 ## Zdroje pravdy
